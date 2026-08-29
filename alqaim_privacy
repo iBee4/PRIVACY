@@ -1,0 +1,165 @@
+# سياسة الخصوصية — تطبيق القائم CNC
+
+**اسم التطبيق:** القائم CNC
+**معرّف التطبيق:** com.bee.alqaim
+**آخر تحديث:** 29/9/2026
+**المطوّر / الجهة المسؤولة:** منصة النحلة
+**البريد للتواصل:** bee1.comp@gmail.com
+
+---
+
+## 1. مقدمة
+
+تطبيق «القائم CNC» تطبيق لعرض كتالوج منتجات القص والتصميم (CNC) وإرسال طلب شراء إلى المتجر
+عبر واتساب. هذه السياسة توضّح ما هي البيانات التي يتعامل معها التطبيق وأين تُحفظ.
+
+**لا يتطلب التطبيق إنشاء حساب ولا تسجيل دخول، ولا نجمع بيانات شخصية على خوادمنا.**
+
+## 2. البيانات المحفوظة على جهازك فقط
+
+يحفظ التطبيق البيانات التالية في التخزين المحلي داخل جهازك، ولا تُرسل إلى خوادمنا ولا إلى أي طرف ثالث:
+
+- **بيانات المستلم**: الاسم، رقم الهاتف، والعنوان التي تُدخلها في صفحة إتمام الطلب،
+  وتُحفظ لتعبئتها تلقائياً في طلبك التالي.
+- **سلة المشتريات**: المنتجات والمقاسات والأنواع والكميات التي اخترتها.
+- **المفضلة**: قائمة المنتجات التي حفظتها.
+- **تفضيلات العرض**: اللغة (عربي/إنجليزي) ووضع المظهر (فاتح/داكن).
+- **ذاكرة مؤقتة للصور**: نسخ من صور المنتجات لتسريع العرض وتقليل استهلاك البيانات.
+
+يمكنك حذف كل ما سبق نهائياً من: إعدادات الجهاز ← التطبيقات ← القائم CNC ← التخزين ← مسح البيانات،
+أو بإلغاء تثبيت التطبيق.
+
+## 3. إرسال الطلب عبر واتساب
+
+عند الضغط على «إرسال الطلب عبر واتساب»، يفتح التطبيق تطبيق واتساب ويجهّز رسالة تحتوي
+اسمك ورقم هاتفك وعنوانك وتفاصيل طلبك. **أنت من يضغط زر الإرسال داخل واتساب**؛ التطبيق لا يرسل
+شيئاً نيابة عنك ولا ينقل هذه البيانات إلى خوادمنا.
+
+بعد الإرسال تصل الرسالة إلى رقم المتجر، وتخضع أثناء النقل والتخزين لسياسة خصوصية
+واتساب (Meta) وليس لهذه السياسة. يستخدم المتجر بياناتك لغرض تنفيذ الطلب والتواصل معك فقط.
+
+## 4. الاتصال بالخوادم
+
+يجلب التطبيق بيانات المنتجات والصور من خدمة **Supabase** (قاعدة بيانات وتخزين). هذه الطلبات
+للقراءة فقط ولا تتضمن أي بيانات شخصية عنك. كما هو الحال في أي اتصال بالإنترنت، قد تُسجَّل
+لدى مزوّد الخدمة بيانات تقنية مثل عنوان IP ونوع الجهاز ووقت الطلب لأغراض التشغيل والأمان.
+
+كما يحمّل التطبيق خط «Cairo» من خدمة Google Fonts عند أول تشغيل، وهو اتصال يخضع لسياسة
+خصوصية Google.
+
+## 5. الأذونات
+
+يطلب التطبيق إذن **الإنترنت** فقط، وهو ضروري لعرض المنتجات والصور. لا يطلب التطبيق الوصول إلى
+الموقع الجغرافي، أو جهات الاتصال، أو الكاميرا، أو الملفات، أو الرسائل.
+
+## 6. لا إعلانات ولا تتبع
+
+لا يحتوي التطبيق على إعلانات، ولا أدوات تحليلات، ولا معرّفات إعلانية، ولا تتبّع عبر التطبيقات
+أو المواقع، ولا نبيع أو نشارك أي بيانات مع أطراف ثالثة لأغراض تسويقية.
+
+## 7. خصوصية الأطفال
+
+التطبيق موجّه لعموم المستخدمين وليس موجّهاً للأطفال دون 13 عاماً، ولا نجمع عن قصد أي بيانات
+منهم. إن كنت وليّ أمر وتعتقد أن طفلك أدخل بيانات في التطبيق، يكفي مسح بيانات التطبيق من
+إعدادات الجهاز لإزالتها.
+
+## 8. حذف البيانات
+
+بما أن جميع بياناتك الشخصية محفوظة على جهازك، فحذفها بيدك وفوري عبر «مسح البيانات» أو إلغاء
+التثبيت. أما الطلبات التي أرسلتها عبر واتساب فيمكنك طلب حذفها من المتجر بمراسلتنا على
+البريد أعلاه.
+
+## 9. الأمان
+
+تتم كل الاتصالات عبر بروتوكول HTTPS المشفّر. البيانات المحفوظة محلياً محمية بعزل التطبيقات
+الذي يوفّره نظام أندرويد.
+
+## 10. التعديلات على السياسة
+
+قد نحدّث هذه السياسة عند إضافة مزايا جديدة. سيظهر تاريخ آخر تحديث في أعلى الصفحة، ويُعدّ
+استمرارك في استخدام التطبيق بعد التحديث موافقة على النسخة المحدّثة.
+
+---
+---
+
+# Privacy Policy — Alqaim CNC
+
+**App name:** Alqaim CNC
+**Package:** com.bee.alqaim
+**Last updated:** 29/9/2026
+**Developer:** Beec Company
+**Contact:** bee1.comp@gmail.com
+
+## 1. Introduction
+
+Alqaim CNC is a catalog app for CNC cutting and design products that lets you send a purchase
+request to the store through WhatsApp. This policy explains what data the app handles and where
+it is stored.
+
+**The app requires no account and no sign-in, and we collect no personal data on our servers.**
+
+## 2. Data stored only on your device
+
+The app stores the following in local storage on your device. It is never uploaded to our servers
+or to any third party:
+
+- **Recipient details**: the name, phone number, and address you enter at checkout, saved so your
+  next order is pre-filled.
+- **Cart**: the products, sizes, types, and quantities you selected.
+- **Favorites**: the products you saved.
+- **Preferences**: language (Arabic/English) and theme (light/dark).
+- **Image cache**: copies of product images for faster loading and less data usage.
+
+You can delete all of it permanently from Settings → Apps → Alqaim CNC → Storage → Clear data, or
+by uninstalling the app.
+
+## 3. Sending an order over WhatsApp
+
+When you tap "Send order via WhatsApp", the app opens WhatsApp with a prepared message containing
+your name, phone number, address, and order details. **You are the one who presses send inside
+WhatsApp** — the app sends nothing on your behalf and does not transmit this data to our servers.
+
+Once sent, the message reaches the store's number and is handled under WhatsApp's (Meta) privacy
+policy, not this one. The store uses your details solely to fulfil your order and contact you
+about it.
+
+## 4. Server connections
+
+The app fetches product data and images from **Supabase** (database and storage). These requests
+are read-only and contain no personal data about you. As with any internet connection, the service
+provider may log technical data such as IP address, device type, and request time for operational
+and security purposes.
+
+The app also downloads the "Cairo" font from Google Fonts on first launch; that connection is
+subject to Google's privacy policy.
+
+## 5. Permissions
+
+The app requests the **Internet** permission only, which is required to show products and images.
+It does not request location, contacts, camera, files, or messages.
+
+## 6. No ads, no tracking
+
+The app contains no advertising, no analytics SDKs, no advertising identifiers, and no cross-app
+or cross-site tracking. We do not sell or share any data with third parties for marketing.
+
+## 7. Children's privacy
+
+The app is intended for a general audience and is not directed at children under 13. We do not
+knowingly collect data from them. If you are a parent and believe your child entered data in the
+app, clearing the app's data from device settings removes it.
+
+## 8. Data deletion
+
+Because all your personal data lives on your device, deleting it is immediate and under your
+control via "Clear data" or uninstalling. For orders already sent over WhatsApp, you may request
+deletion by contacting us at the address above.
+
+## 9. Security
+
+All connections use encrypted HTTPS. Locally stored data is protected by Android's app sandbox.
+
+## 10. Changes to this policy
+
+We may update this policy as features change. The "Last updated" date at the top will reflect
+this, and continued use of the app after an update constitutes acceptance of the revised policy.
