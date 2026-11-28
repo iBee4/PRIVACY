@@ -1,0 +1,173 @@
+# سياسة الخصوصية — تطبيق أقرا (Iqra)
+
+**آخر تحديث:** 29 تشرين الثاني 2026
+
+تطبيق «أقرا» منصّة تعليمية للطالب العراقي: دروس، فيديوهات، ملازم وكتب، جدول دراسي وواجبات. تشرح هذه السياسة ما نجمعه من بيانات، ولماذا، وكيف نحميه، وما حقوقك فيه.
+
+## 1. البيانات التي نجمعها
+
+**بيانات الحساب**
+- البريد الإلكتروني وكلمة المرور (مشفّرة)، أو بيانات حساب Google إن سجّلت الدخول به (الاسم، البريد، الصورة).
+
+**بيانات الملف الشخصي** — تُدخلها أنت، وأغلبها اختياري:
+- الاسم الكامل واسم العرض.
+- رقم الهاتف.
+- الصورة الشخصية أو الشارة.
+- المحافظة واسم المدرسة.
+- الصف والفرع الدراسي.
+- الجنس وتاريخ الميلاد.
+
+**بيانات الاستخدام التعليمي**
+- تقدّمك في الدروس والمحتوى (ما شاهدته أو أكملته).
+- جدولك الدراسي وواجباتك.
+- وقت آخر تسجيل دخول.
+
+**الملفات على جهازك**
+- الكتب والملازم التي تنزّلها تُحفظ في مجلد التطبيق الداخلي على جهازك فقط، ولا تُرفع إلى خوادمنا.
+- الصور التي تختارها من معرض الصور تُستعمل لصورتك الشخصية فقط، وبإذنك.
+
+**ما لا نجمعه:** لا نجمع موقعك الجغرافي، ولا جهات الاتصال، ولا نستعمل أدوات إعلانات أو تتبّع أو تحليلات تابعة لجهات خارجية.
+
+## 2. لماذا نستعمل بياناتك
+
+- لإنشاء حسابك وتسجيل دخولك.
+- لعرض المحتوى المناسب لصفّك وفرعك.
+- لحفظ تقدّمك وجدولك وواجباتك ومزامنتها بين أجهزتك.
+- لتخصيص ملفك الشخصي.
+- لحماية التطبيق ومنع إساءة الاستخدام.
+
+لا نبيع بياناتك، ولا نؤجّرها، ولا نشاركها لأغراض تسويقية.
+
+## 3. الجهات الخارجية
+
+نعتمد على خدمات موثوقة لتشغيل التطبيق، ولكلٍّ منها سياسة خصوصيتها:
+
+| الخدمة | الغرض |
+|---|---|
+| **Supabase** | قاعدة البيانات، تسجيل الدخول، وتخزين الملفات والصور |
+| **Google Sign-In** | تسجيل الدخول بحساب Google (اختياري) |
+| **YouTube** | عرض بعض فيديوهات الدروس داخل التطبيق؛ تخضع المشاهدة لسياسة خصوصية Google |
+| **Google Fonts** | تحميل خطوط الواجهة |
+
+## 4. حماية البيانات
+
+- الاتصال بخوادمنا مشفّر (HTTPS).
+- قاعدة البيانات محميّة بسياسات أمان على مستوى الصفّ (RLS): لا يرى أيّ مستخدم بيانات غيره.
+- كلمات المرور لا تُخزَّن نصّاً صريحاً.
+
+لا توجد وسيلة نقل أو تخزين آمنة مئة بالمئة، لكننا نتّخذ إجراءات معقولة لحماية بياناتك.
+
+## 5. الأطفال
+
+التطبيق موجّه للطلاب، ومنهم من هم دون 18 سنة. إن كان عمرك أقلّ من 13 سنة، فاستعمل التطبيق بموافقة وليّ أمرك وإشرافه. لا نجمع من الأطفال إلا ما يلزم لتقديم الخدمة التعليمية. إن علم وليّ الأمر أن طفله قدّم بيانات دون موافقته، فليتواصل معنا لحذفها.
+
+## 6. مدة الاحتفاظ والحذف
+
+- نحتفظ ببياناتك ما دام حسابك فعّالاً.
+- يمكنك طلب حذف حسابك وكل بياناته المرتبطة به بمراسلتنا على البريد أدناه، ونُتمّ الحذف خلال 30 يوماً.
+- الملفات المنزّلة على جهازك تُحذف بحذف التطبيق.
+
+## 7. حقوقك
+
+لك أن:
+- تطّلع على بياناتك وتعدّلها من صفحة الملف الشخصي.
+- تطلب نسخة من بياناتك.
+- تطلب حذف حسابك وبياناته.
+- تسحب إذن الوصول إلى الصور من إعدادات جهازك في أيّ وقت.
+
+## 8. التعديلات على هذه السياسة
+
+قد نحدّث هذه السياسة من وقت لآخر، وننشر النسخة الجديدة في هذه الصفحة مع تاريخ التحديث. التعديلات الجوهرية نُعلمك بها داخل التطبيق.
+
+## 9. تواصل معنا
+
+لأيّ سؤال أو طلب يخصّ خصوصيتك:
+**البريد الإلكتروني:** [ضع بريد الدعم هنا]
+
+---
+
+# Privacy Policy — Iqra App
+
+**Last updated:** November 29, 2026
+
+Iqra is an educational platform for Iraqi students. It offers lessons, videos, booklets and books, a class timetable, and homework. This policy explains what data we collect, why, how we protect it, and your rights.
+
+## 1. Data we collect
+
+**Account data**
+- Email and password (hashed), or your Google account details if you sign in with Google (name, email, photo).
+
+**Profile data.** You enter this yourself; most of it is optional.
+- Full name and display name.
+- Phone number.
+- Profile picture or badge.
+- Governorate and school name.
+- Grade and study branch.
+- Gender and date of birth.
+
+**Learning activity**
+- Lesson and content progress.
+- Your timetable and homework.
+- Last sign-in time.
+
+**Files on your device**
+- Books and booklets you download are stored only in the app's private folder on your device and are never uploaded to our servers.
+- Photos you pick from your gallery are used only as your profile picture, with your permission.
+
+**What we do not collect:** we do not collect location or contacts, and we use no third-party advertising, tracking, or analytics tools.
+
+## 2. How we use your data
+
+- To create your account and sign you in.
+- To show content for your grade and branch.
+- To save and sync your progress, timetable, and homework across devices.
+- To personalize your profile.
+- To protect the app against abuse.
+
+We do not sell, rent, or share your data for marketing.
+
+## 3. Third-party services
+
+Each of these services has its own privacy policy.
+
+| Service | Purpose |
+|---|---|
+| **Supabase** | Database, authentication, file and image storage |
+| **Google Sign-In** | Optional sign-in with Google |
+| **YouTube** | Some lesson videos are played in-app, subject to Google's privacy policy |
+| **Google Fonts** | Interface fonts |
+
+## 4. Security
+
+- All traffic is encrypted over HTTPS.
+- The database enforces row-level security (RLS), so no user can see another user's data.
+- Passwords are never stored in plain text.
+
+No method of transmission or storage is 100% secure, but we take reasonable measures to protect your data.
+
+## 5. Children
+
+The app is meant for students, some of whom are under 18. Users under 13 should use the app with a parent's or guardian's consent and supervision. We collect from children only what is needed to provide the educational service. If a parent learns that their child provided data without consent, they can contact us to have it deleted.
+
+## 6. Retention and deletion
+
+- We keep your data while your account is active.
+- You can request deletion of your account and all associated data by emailing us. We complete deletion within 30 days.
+- Downloaded files are removed when you uninstall the app.
+
+## 7. Your rights
+
+You can:
+- View and edit your data from the profile screen.
+- Request a copy of your data.
+- Request deletion of your account and its data.
+- Revoke photo access in your device settings at any time.
+
+## 8. Changes
+
+We may update this policy from time to time. The new version, with its date, will be posted on this page, and we will notify you in the app of significant changes.
+
+## 9. Contact
+
+For any privacy question or request:
+**Email:** [your support email here]
